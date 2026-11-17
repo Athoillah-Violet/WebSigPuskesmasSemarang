@@ -1,0 +1,472 @@
+/********** Template CSS **********/
+:root {
+    --primary: #13C5DD;
+    --secondary: #354F8E;
+    --light: #EFF5F9;
+    --dark: #1D2A4D;
+}
+
+.btn {
+    font-weight: 700;
+    transition: .5s;
+}
+
+.btn:hover {
+    -webkit-box-shadow: 0 8px 6px -6px #555555;
+    -moz-box-shadow: 0 8px 6px -6px #555555;
+    box-shadow: 0 8px 6px -6px #555555;
+}
+
+.btn-primary {
+    color: #FFFFFF;
+}
+
+.btn-square {
+    width: 36px;
+    height: 36px;
+}
+
+.btn-sm-square {
+    width: 28px;
+    height: 28px;
+}
+
+.btn-lg-square {
+    width: 46px;
+    height: 46px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 30px;
+    bottom: 0;
+    border-radius: 50% 50% 0 0;
+    z-index: 99;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    font-family: 'Jost', sans-serif;
+    position: relative;
+    margin-left: 30px;
+    padding: 30px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+    outline: none;
+    transition: .5s;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+
+@media (min-width: 992px) {
+    .navbar-light .navbar-nav .nav-link::before {
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 5px;
+        bottom: 0;
+        left: 50%;
+        background: var(--primary);
+        transition: .5s;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover::before,
+    .navbar-light .navbar-nav .nav-link.active::before {
+        width: 100%;
+        left: 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .navbar-light .navbar-nav .nav-link  {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+.hero-header {
+    background: url(../img/hero.jpg) top right no-repeat;
+    background-size: cover;
+}
+
+.service-item {
+    position: relative;
+    height: 350px;
+    padding: 0 30px;
+    transition: .5s;
+}
+
+.service-item .service-icon {
+    width: 150px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    border-radius: 50%;
+    transform: rotate(-14deg);
+}
+
+.service-item .service-icon i {
+    transform: rotate(15deg);
+}
+
+.service-item a.btn {
+    position: absolute;
+    width: 60px;
+    bottom: -48px;
+    left: 50%;
+    margin-left: -30px;
+    opacity: 0;
+}
+
+.service-item:hover a.btn {
+    bottom: -24px;
+    opacity: 1;
+}
+
+@media (min-width: 576px) {
+    .team-item .row {
+        height: 350px;
+    }
+}
+
+.team-carousel .owl-nav {
+    position: absolute;
+    padding: 0 45px;
+    width: 100%;
+    height: 45px;
+    top: calc(50% - 22.5px);
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.team-carousel .owl-nav .owl-prev,
+.team-carousel .owl-nav .owl-next {
+    position: relative;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    background: var(--primary);
+    border-radius: 45px;
+    font-size: 22px;
+    transition: .5s;
+}
+
+.team-carousel .owl-nav .owl-prev:hover,
+.team-carousel .owl-nav .owl-next:hover {
+    background: var(--dark);
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 20px;
+    height: 20px;
+    background: var(--light);
+    border: 2px solid var(--primary);
+    border-radius: 20px;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    width: 40px;
+    height: 40px;
+    background: var(--primary);
+}
+
+.testimonial-carousel .owl-item img {
+    width: 150px;
+    height: 150px;
+}
+
+
+/********** SIG Specific Styles **********/
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+/* Stepper Alur Kerja */
+.workflow-step {
+    position: relative;
+    padding: 24px 16px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(29, 42, 77, 0.06);
+    transition: all 0.3s ease;
+    height: 100%;
+    border-top: 4px solid var(--primary);
+}
+
+.workflow-step:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(19, 197, 221, 0.18);
+}
+
+.workflow-num {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--light);
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 auto 15px;
+    border: 2px solid var(--primary);
+    transition: 0.3s;
+}
+
+.workflow-step:hover .workflow-num {
+    background: var(--primary);
+    color: #FFFFFF;
+}
+
+/* Map Gallery & Lightbox */
+.map-card {
+    background: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: all 0.3s ease;
+}
+
+.map-card:hover {
+    box-shadow: 0 10px 30px rgba(19, 197, 221, 0.2);
+}
+
+.map-img-container {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    background: #000;
+}
+
+.map-img-container img {
+    transition: transform 0.4s ease;
+}
+
+.map-img-container:hover img {
+    transform: scale(1.03);
+    opacity: 0.92;
+}
+
+.map-img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(29, 42, 77, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.map-img-container:hover .map-img-overlay {
+    opacity: 1;
+}
+
+.map-legend-box {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 12px 16px;
+    border-left: 4px solid var(--primary);
+}
+
+.legend-badge {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-right: 6px;
+    border: 1px solid rgba(0,0,0,0.15);
+}
+
+/* Color Legend Badges */
+.bg-leg-blue { background-color: #2b83ba; }
+.bg-leg-brown { background-color: #cea05a; }
+.bg-leg-green { background-color: #2ca25f; }
+.bg-leg-cyan { background-color: #13C5DD; }
+.bg-leg-red { background-color: #e74c3c; }
+.bg-leg-yellow { background-color: #f1c40f; }
+
+/* Interactive Map Iframe */
+.interactive-map-wrapper {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(29, 42, 77, 0.12);
+    border: 3px solid #E2E8F0;
+    background: #FFFFFF;
+}
+
+.interactive-map-frame {
+    width: 100%;
+    height: 600px;
+    border: none;
+    display: block;
+}
+
+/* Sortable & Filterable Table */
+.data-table-container {
+    background: #FFFFFF;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 6px 25px rgba(29, 42, 77, 0.08);
+}
+
+.table th.sortable-th {
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+    background-color: #F8FAFC;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.table th.sortable-th:hover {
+    background-color: #E2E8F0;
+    color: var(--primary);
+}
+
+.table th.sortable-th i {
+    font-size: 11px;
+    margin-left: 4px;
+    opacity: 0.5;
+}
+
+.table th.sortable-th.sorted i {
+    opacity: 1;
+    color: var(--primary);
+}
+
+.badge-kat-rendah {
+    background-color: #E0F2FE;
+    color: #0369A1;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.badge-kat-sedang {
+    background-color: #FEF3C7;
+    color: #B45309;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.badge-kat-tinggi {
+    background-color: #DCFCE7;
+    color: #15803D;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+/* Bar Chart */
+.chart-container {
+    background: #FFFFFF;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 6px 25px rgba(29, 42, 77, 0.08);
+}
+
+.bar-row {
+    margin-bottom: 11px;
+    align-items: center;
+}
+
+.bar-label {
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--dark);
+    text-align: right;
+    padding-right: 12px;
+}
+
+.bar-track {
+    background: #EEF2F6;
+    border-radius: 8px;
+    height: 24px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 0.8s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 8px;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.bar-val-text {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark);
+    padding-left: 10px;
+}
+
+/* Discussion Highlights */
+.insight-card {
+    border-radius: 12px;
+    padding: 24px;
+    height: 100%;
+    transition: 0.3s;
+    border-top: 5px solid;
+}
+
+.insight-card.priority {
+    background: #FFF5F5;
+    border-color: #E53E3E;
+}
+
+.insight-card.well-served {
+    background: #F0FFF4;
+    border-color: #38A169;
+}
+
+.insight-card.limitation {
+    background: #FEFCBF;
+    border-color: #D69E2E;
+}

@@ -226,15 +226,39 @@
         // Tab switch handler for interactive map resize
         $('button[data-bs-toggle="pill"]').on('shown.bs.tab', function (e) {
             var target = $(e.target).attr('data-bs-target');
-            if (target === '#pills-petainteraktif') {
-                var iframe = document.querySelector('.interactive-map-frame');
+            if (target) {
+                var iframe = $(target).find('.interactive-map-frame')[0];
                 if (iframe && iframe.contentWindow) {
                     try {
-                        if (iframe.contentWindow.map) {
-                            iframe.contentWindow.map.invalidateSize();
+                        if (iframe.contentWindow.fitMapToKabupaten) {
+                            iframe.contentWindow.fitMapToKabupaten();
+                        } else if (iframe.contentWindow.map && iframe.contentWindow.map.updateSize) {
+                            iframe.contentWindow.map.updateSize();
                         }
                     } catch (err) {}
                 }
+            }
+        });
+
+        // Toggle Referensi Tambahan (6-20)
+        $('#btnToggleReferences').on('click', function () {
+            var extras = $('.ref-extra');
+            var isHidden = extras.first().hasClass('d-none');
+            if (isHidden) {
+                extras.removeClass('d-none');
+                $(this).html('<i class="fa fa-chevron-up me-2"></i>Tampilkan Lebih Sedikit');
+            } else {
+                extras.addClass('d-none');
+                $(this).html('<i class="fa fa-chevron-down me-2"></i>Lihat Lebih Banyak (20 Referensi)');
+            }
+        });
+
+        // Event listener saat link rujukan [12] diklik
+        $('a[href="#ref-12"]').on('click', function () {
+            var extras = $('.ref-extra');
+            if (extras.first().hasClass('d-none')) {
+                extras.removeClass('d-none');
+                $('#btnToggleReferences').html('<i class="fa fa-chevron-up me-2"></i>Tampilkan Lebih Sedikit');
             }
         });
 

@@ -101,6 +101,7 @@
                     </div>
                     <div class="pt-2">
                         <a href="#peta" class="btn btn-light rounded-pill py-md-3 px-md-5 me-2 mb-2"><i class="fa fa-map me-2"></i>Eksplorasi Peta</a>
+                        <a href="artikel.pdf" download="artikel.pdf" class="btn btn-outline-light rounded-pill py-md-3 px-md-5 me-2 mb-2"><i class="fa fa-file-pdf me-2"></i>Unduh Artikel (PDF)</a>
                         <a href="#tabel" class="btn btn-outline-light rounded-pill py-md-3 px-md-5 mb-2"><i class="fa fa-table me-2"></i>Lihat Data Kecamatan</a>
                     </div>
                 </div>
@@ -364,18 +365,18 @@
     <div class="container-fluid py-5" id="peta">
         <div class="container">
             <div class="text-center mx-auto mb-5" style="max-width: 750px;">
-                <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">Peta Tematik & Interaktif</h5>
+                <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">Peta Tematik Interaktif</h5>
                 <h2 class="display-6">Visualisasi Geospasial Kabupaten Semarang Tahun 2024</h2>
                 <div class="alert alert-info py-2 px-3 mt-3 d-inline-block small text-start border-0 shadow-sm" style="background-color: #E0F2FE; color: #0369A1;">
                     <i class="fa fa-info-circle me-2"></i><strong>Catatan Geografis:</strong> Area kosong di bagian tengah peta adalah <strong>Kota Salatiga</strong> (daerah otonom di luar wilayah kajian Kabupaten Semarang).
                 </div>
             </div>
 
-            <!-- Tab Navigation for Maps -->
+            <!-- Tab Navigation for 3 Interactive Maps -->
             <ul class="nav nav-pills justify-content-center mb-4" id="pills-tab" role="tablist">
                 <li class="nav-item" role="presentation">
                     <button class="nav-link active px-4 py-2 me-2 mb-2 fw-bold" id="pills-peta1-tab" data-bs-toggle="pill" data-bs-target="#pills-peta1" type="button" role="tab">
-                        <i class="fa fa-map me-2"></i>Peta 1: Kepadatan Penduduk
+                        <i class="fa fa-users me-2"></i>Peta 1: Kepadatan Penduduk
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
@@ -388,165 +389,72 @@
                         <i class="fa fa-balance-scale me-2"></i>Peta 3: Rasio Puskesmas
                     </button>
                 </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link px-4 py-2 mb-2 fw-bold btn-outline-primary" id="pills-petainteraktif-tab" data-bs-toggle="pill" data-bs-target="#pills-petainteraktif" type="button" role="tab">
-                        <i class="fa fa-globe-asia me-2"></i>Peta Web GIS Interaktif
-                    </button>
-                </li>
             </ul>
 
-            <!-- Tab Content -->
+            <!-- Tab Content for 3 Interactive Maps -->
             <div class="tab-content" id="pills-tabContent">
                 
-                <!-- Peta 1 -->
+                <!-- Peta 1: Kepadatan Penduduk -->
                 <div class="tab-pane fade show active" id="pills-peta1" role="tabpanel">
-                    <div class="row g-4 align-items-center">
-                        <div class="col-lg-8">
-                            <div class="map-card">
-                                <div class="map-img-container" data-desc="Peta Tematik Kepadatan Penduduk Kabupaten Semarang Tahun 2024 menggunakan Klasifikasi Natural Breaks (Jenks) 3 Kelas.">
-                                    <img src="img/kepadatan.png" alt="Peta 1: Kepadatan Penduduk Kabupaten Semarang 2024" class="img-fluid w-100 rounded">
-                                    <div class="map-img-overlay">
-                                        <span class="btn btn-primary rounded-pill"><i class="fa fa-search-plus me-2"></i>Klik untuk Memperbesar</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4">
-                            <div class="p-4 bg-light rounded-3 h-100 border">
-                                <h4 class="fw-bold text-dark mb-3">Peta 1: Kepadatan Penduduk</h4>
-                                <p class="text-secondary small">
-                                    Memetakan persebaran kepadatan penduduk (jiwa/km&sup2;) di 19 kecamatan Kabupaten Semarang tahun 2024. Konsentrasi kepadatan tertinggi berada di Ambarawa, Bergas, dan Ungaran Barat.
-                                </p>
-                                
-                                <h6 class="fw-bold text-dark mt-4 mb-2">Legenda Warna (Natural Breaks):</h6>
-                                <div class="map-legend-box mb-3">
-                                    <div class="d-flex align-items-center mb-2">
-                                        <span class="legend-badge bg-leg-blue"></span>
-                                        <strong class="me-2 small">Rendah (Biru):</strong>
-                                        <span class="small text-muted">556,34 &ndash; 905,40 jiwa/km&sup2;</span>
-                                    </div>
-                                    <div class="d-flex align-items-center mb-2">
-                                        <span class="legend-badge bg-leg-brown"></span>
-                                        <strong class="me-2 small">Sedang (Cokelat):</strong>
-                                        <span class="small text-muted">1.016,12 &ndash; 1.485,77 jiwa/km&sup2;</span>
-                                    </div>
-                                    <div class="d-flex align-items-center">
-                                        <span class="legend-badge bg-leg-green"></span>
-                                        <strong class="me-2 small">Tinggi (Hijau):</strong>
-                                        <span class="small text-muted">1.697,38 &ndash; 2.185,16 jiwa/km&sup2;</span>
-                                    </div>
-                                </div>
-                                <div class="small text-muted">
-                                    <i class="fa fa-mouse-pointer me-1"></i> <em>Klik gambar peta untuk melihat tampilan resolusi penuh (Lightbox).</em>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Peta 2 -->
-                <div class="tab-pane fade" id="pills-peta2" role="tabpanel">
-                    <div class="row g-4 align-items-center">
-                        <div class="col-lg-8">
-                            <div class="map-card">
-                                <div class="map-img-container" data-desc="Peta Tematik Jumlah Unit Fasilitas Puskesmas per Kecamatan di Kabupaten Semarang Tahun 2024.">
-                                    <img src="img/puskesmas.png" alt="Peta 2: Jumlah Fasilitas Puskesmas Kabupaten Semarang 2024" class="img-fluid w-100 rounded">
-                                    <div class="map-img-overlay">
-                                        <span class="btn btn-primary rounded-pill"><i class="fa fa-search-plus me-2"></i>Klik untuk Memperbesar</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4">
-                            <div class="p-4 bg-light rounded-3 h-100 border">
-                                <h4 class="fw-bold text-dark mb-3">Peta 2: Jumlah Puskesmas</h4>
-                                <p class="text-secondary small">
-                                    Menampilkan sebaran jumlah unit Puskesmas fisik yang beroperasi di tiap kecamatan. Seluruh kecamatan telah memenuhi regulasi minimal 1 unit, dengan 7 kecamatan memiliki 2 unit fasilitas (total 26 Puskesmas).
-                                </p>
-                                
-                                <h6 class="fw-bold text-dark mt-4 mb-2">Legenda Warna:</h6>
-                                <div class="map-legend-box mb-3">
-                                    <div class="d-flex align-items-center mb-2">
-                                        <span class="legend-badge bg-leg-cyan"></span>
-                                        <strong class="me-2 small">1 Puskesmas (Cyan):</strong>
-                                        <span class="small text-muted">12 Kecamatan</span>
-                                    </div>
-                                    <div class="d-flex align-items-center">
-                                        <span class="legend-badge bg-leg-green"></span>
-                                        <strong class="me-2 small">2 Puskesmas (Hijau):</strong>
-                                        <span class="small text-muted">7 Kecamatan</span>
-                                    </div>
-                                </div>
-                                <div class="small text-muted">
-                                    <i class="fa fa-mouse-pointer me-1"></i> <em>Klik gambar peta untuk melihat tampilan resolusi penuh (Lightbox).</em>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Peta 3 -->
-                <div class="tab-pane fade" id="pills-peta3" role="tabpanel">
-                    <div class="row g-4 align-items-center">
-                        <div class="col-lg-8">
-                            <div class="map-card">
-                                <div class="map-img-container" data-desc="Peta Tematik Rasio Puskesmas terhadap Kepadatan Penduduk Kabupaten Semarang Tahun 2024.">
-                                    <img src="img/Qgis_analisis_sebaran_fasilitas_dan_kepadatan.png" alt="Peta 3: Rasio Puskesmas per 10.000 Penduduk Kabupaten Semarang 2024" class="img-fluid w-100 rounded">
-                                    <div class="map-img-overlay">
-                                        <span class="btn btn-primary rounded-pill"><i class="fa fa-search-plus me-2"></i>Klik untuk Memperbesar</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4">
-                            <div class="p-4 bg-light rounded-3 h-100 border">
-                                <h4 class="fw-bold text-dark mb-3">Peta 3: Rasio Puskesmas</h4>
-                                <p class="text-secondary small">
-                                    Menggambarkan rasio ketersediaan Puskesmas per 10.000 penduduk. Menunjukkan adanya anomali di mana kecamatan dengan kepadatan tinggi justru memiliki rasio Puskesmas berkategori Rendah.
-                                </p>
-                                
-                                <h6 class="fw-bold text-dark mt-4 mb-2">Legenda Warna (Natural Breaks):</h6>
-                                <div class="map-legend-box mb-3">
-                                    <div class="d-flex align-items-center mb-2">
-                                        <span class="legend-badge bg-leg-red"></span>
-                                        <strong class="me-2 small">Rendah (Merah):</strong>
-                                        <span class="small text-muted">0,128 &ndash; 0,194 per 10rb pddk</span>
-                                    </div>
-                                    <div class="d-flex align-items-center mb-2">
-                                        <span class="legend-badge bg-leg-yellow"></span>
-                                        <strong class="me-2 small">Sedang (Kuning):</strong>
-                                        <span class="small text-muted">0,208 &ndash; 0,283 per 10rb pddk</span>
-                                    </div>
-                                    <div class="d-flex align-items-center">
-                                        <span class="legend-badge bg-leg-green"></span>
-                                        <strong class="me-2 small">Tinggi (Hijau):</strong>
-                                        <span class="small text-muted">0,317 &ndash; 0,426 per 10rb pddk</span>
-                                    </div>
-                                </div>
-                                <div class="small text-muted">
-                                    <i class="fa fa-mouse-pointer me-1"></i> <em>Klik gambar peta untuk melihat tampilan resolusi penuh (Lightbox).</em>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Peta Interaktif -->
-                <div class="tab-pane fade" id="pills-petainteraktif" role="tabpanel">
                     <div class="interactive-map-wrapper">
                         <div class="p-3 bg-white border-bottom d-flex flex-wrap justify-content-between align-items-center">
                             <div>
-                                <h5 class="fw-bold text-dark mb-0"><i class="fa fa-layer-group text-primary me-2"></i>Peta Web GIS Interaktif (qgis2web Leaflet)</h5>
-                                <small class="text-muted">Arahkan kursor atau klik poligon kecamatan untuk melihat popup data spasial secara langsung.</small>
+                                <h5 class="fw-bold text-dark mb-0"><i class="fa fa-users text-primary me-2"></i>Peta Interaktif 1: Kepadatan Penduduk (jiwa/km²)</h5>
+                                <small class="text-muted">Arahkan kursor atau klik poligon kecamatan untuk melihat popup rincian data kepadatan.</small>
                             </div>
-                            <div class="small text-secondary mt-2 mt-md-0">
-                                <span class="badge bg-light text-dark border me-2"><i class="fa fa-map text-primary me-1"></i>Basemap: CartoDB Positron</span>
-                                <span class="badge bg-light text-dark border"><i class="fa fa-check-circle text-success me-1"></i>Fitur Pencarian Aktif</span>
+                            <div class="small text-secondary mt-2 mt-md-0 d-flex flex-wrap align-items-center gap-2">
+                                <span class="badge" style="background-color: rgba(209,96,30,1.0); color: #fff;">Rendah</span>
+                                <span class="badge" style="background-color: rgba(200,214,40,1.0); color: #000;">Sedang</span>
+                                <span class="badge" style="background-color: rgba(40,200,67,1.0); color: #fff;">Tinggi</span>
+                                <span class="badge bg-light text-dark border ms-2"><i class="fa fa-search text-primary me-1"></i>Fitur Pencarian Aktif</span>
                             </div>
                         </div>
-                        <iframe src="peta_interaktif/index.html" class="interactive-map-frame" title="Peta Web GIS Interaktif Kabupaten Semarang"></iframe>
+                        <iframe src="peta_interaktif/kepadatan/index.html" class="interactive-map-frame" title="Peta Interaktif Kepadatan Penduduk Kabupaten Semarang 2024"></iframe>
                         <div class="p-2 bg-light border-top text-center small text-muted">
-                            &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" class="text-secondary">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions" target="_blank" class="text-secondary">CARTO</a> &bull; Batas Wilayah oleh LapakGIS &bull; Digenerate via qgis2web Leaflet
+                            &copy; OpenStreetMap contributors &bull; Batas Wilayah oleh LapakGIS &bull; Digenerate via qgis2web OpenLayers
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peta 2: Jumlah Puskesmas -->
+                <div class="tab-pane fade" id="pills-peta2" role="tabpanel">
+                    <div class="interactive-map-wrapper">
+                        <div class="p-3 bg-white border-bottom d-flex flex-wrap justify-content-between align-items-center">
+                            <div>
+                                <h5 class="fw-bold text-dark mb-0"><i class="fa fa-clinic-medical text-primary me-2"></i>Peta Interaktif 2: Jumlah Unit Fasilitas Puskesmas</h5>
+                                <small class="text-muted">Arahkan kursor atau klik poligon kecamatan untuk melihat jumlah unit Puskesmas.</small>
+                            </div>
+                            <div class="small text-secondary mt-2 mt-md-0 d-flex flex-wrap align-items-center gap-2">
+                                <span class="badge" style="background-color: rgba(255,251,1,1.0); color: #000; border: 1px solid #ccc;">1 Unit Puskesmas</span>
+                                <span class="badge" style="background-color: rgba(47,199,62,1.0); color: #fff;">2 Unit Puskesmas</span>
+                                <span class="badge bg-light text-dark border ms-2"><i class="fa fa-search text-primary me-1"></i>Fitur Pencarian Aktif</span>
+                            </div>
+                        </div>
+                        <iframe src="peta_interaktif/puskesmas/index.html" class="interactive-map-frame" title="Peta Interaktif Jumlah Puskesmas Kabupaten Semarang 2024"></iframe>
+                        <div class="p-2 bg-light border-top text-center small text-muted">
+                            &copy; OpenStreetMap contributors &bull; Batas Wilayah oleh LapakGIS &bull; Digenerate via qgis2web OpenLayers
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peta 3: Rasio Puskesmas -->
+                <div class="tab-pane fade" id="pills-peta3" role="tabpanel">
+                    <div class="interactive-map-wrapper">
+                        <div class="p-3 bg-white border-bottom d-flex flex-wrap justify-content-between align-items-center">
+                            <div>
+                                <h5 class="fw-bold text-dark mb-0"><i class="fa fa-balance-scale text-primary me-2"></i>Peta Interaktif 3: Rasio Puskesmas per 10.000 Penduduk</h5>
+                                <small class="text-muted">Arahkan kursor atau klik poligon kecamatan untuk melihat rasio fasilitas terhadap penduduk.</small>
+                            </div>
+                            <div class="small text-secondary mt-2 mt-md-0 d-flex flex-wrap align-items-center gap-2">
+                                <span class="badge" style="background-color: rgba(123,174,222,1.0); color: #fff;">Rendah</span>
+                                <span class="badge" style="background-color: rgba(236,136,41,1.0); color: #fff;">Sedang</span>
+                                <span class="badge" style="background-color: rgba(206,76,206,1.0); color: #fff;">Tinggi</span>
+                                <span class="badge bg-light text-dark border ms-2"><i class="fa fa-search text-primary me-1"></i>Fitur Pencarian Aktif</span>
+                            </div>
+                        </div>
+                        <iframe src="peta_interaktif/rasio/index.html" class="interactive-map-frame" title="Peta Interaktif Rasio Puskesmas Kabupaten Semarang 2024"></iframe>
+                        <div class="p-2 bg-light border-top text-center small text-muted">
+                            &copy; OpenStreetMap contributors &bull; Batas Wilayah oleh LapakGIS &bull; Digenerate via qgis2web OpenLayers
                         </div>
                     </div>
                 </div>
@@ -563,6 +471,7 @@
             <div class="text-center mx-auto mb-5" style="max-width: 750px;">
                 <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">Tabel Data & Grafik Batang</h5>
                 <h2 class="display-6">Data Tabular 19 Kecamatan & Visualisasi Kepadatan Penduduk</h2>
+                <p class="text-muted small mt-2">Sumber Data: Badan Pusat Statistik Kabupaten Semarang, <em>Kabupaten Semarang dalam Angka 2025</em> <a href="#ref-12" class="text-primary fw-bold text-decoration-none">[12]</a></p>
             </div>
 
             <!-- Kontrol Filter Tabel -->
@@ -842,47 +751,96 @@
             <div class="row justify-content-center">
                 <div class="col-lg-10">
                     <div class="bg-white p-4 p-md-5 rounded shadow-sm">
-                        <ol class="list-group list-group-numbered list-group-flush">
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>Badan Pusat Statistik Kabupaten Semarang.</strong> (2025). <em>Kabupaten Semarang Dalam Angka 2025 (Semarang Regency in Figures 2025)</em>. BPS Kabupaten Semarang. Tabel 1.1.1 Luas Daerah Menurut Kecamatan di Kabupaten Semarang (hal. 10) & Tabel 3.1.4 Penduduk Menurut Kecamatan di Kabupaten Semarang (hal. 90). 
-                                <br>
-                                <a href="https://semarangkab.bps.go.id/en/publication/2025/02/28/78761b982ba471d3553c1d8b/semarang-regency-in-figures-2025.html" target="_blank" class="small text-primary text-decoration-none">
-                                    https://semarangkab.bps.go.id/en/publication/2025/02/28/78761b982ba471d3553c1d8b/semarang-regency-in-figures-2025.html
-                                </a>
+                        <!-- Daftar 20 Referensi dalam 1 Container Terpadu -->
+                        <ol class="list-group list-group-numbered list-group-flush mb-0" id="daftarReferensi">
+                            <li class="list-group-item px-0 py-3 text-secondary" id="ref-1">
+                                <strong>G. J. Musa et al.</strong>, “Use of GIS Mapping as a Public Health Tool–-From Cholera to Cancer,” 2013, SAGE Publications Ltd. doi: <a href="https://doi.org/10.4137/HSI.S10471" target="_blank" class="text-primary text-decoration-none">10.4137/HSI.S10471</a>.
                             </li>
 
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>Dinas Kesehatan Kabupaten Semarang.</strong> (2024). <em>Satu Data Kabupaten Semarang: Sebaran Fasilitas Pelayanan Kesehatan Puskesmas Tahun 2024</em>. Pemerintah Kabupaten Semarang. 
-                                <br>
-                                <a href="https://data.semarangkab.go.id" target="_blank" class="small text-primary text-decoration-none">
-                                    https://data.semarangkab.go.id
-                                </a>
+                            <li class="list-group-item px-0 py-3 text-secondary" id="ref-2">
+                                <strong>P. Harimurti, J. Prawira, and K. Hort</strong>, <em>The Republic of Indonesia Health System Review Asia Pacific Observatory on Health Systems and Policies</em>, vol. 7, no. 1. 2017.
                             </li>
 
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>LapakGIS.</strong> Data Vektor Batas Administrasi Kecamatan Seluruh Wilayah Kabupaten Semarang, Shapefile (.shp).
+                            <li class="list-group-item px-0 py-3 text-secondary" id="ref-3">
+                                <strong>Kementerian Kesehatan Republik Indonesia</strong>, <em>Peraturan Menteri Kesehatan Nomor 19 Tahun 2024 tentang Penyelenggaraan Pusat Kesehatan Masyarakat</em>. 2024.
                             </li>
 
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>Kementerian Kesehatan Republik Indonesia.</strong> (2024). <em>Peraturan Menteri Kesehatan Republik Indonesia Nomor 19 Tahun 2024 tentang Penyelenggaraan Pelayanan Kesehatan di Pusat Kesehatan Masyarakat</em>. JDIH BPK RI. 
-                                <br>
-                                <a href="https://peraturan.bpk.go.id/Details/312837" target="_blank" class="small text-primary text-decoration-none">
-                                    https://peraturan.bpk.go.id/Details/312837
-                                </a>
+                            <li class="list-group-item px-0 py-3 text-secondary" id="ref-4">
+                                <strong>W. S. Agustin, H. A. Prastika, G. K. Kendrasti, R. Fajriyah, and V. Le-Quy</strong>, “Clustering the Depression Prevalence in Indonesia Provinces through Natural Breaks Jenks Method,” <em>Clinical Practice & Epidemiology in Mental Health</em>, vol. 21, no. 1, May 2025, doi: <a href="https://doi.org/10.2174/0117450179375982250512114928" target="_blank" class="text-primary text-decoration-none">10.2174/0117450179375982250512114928</a>.
                             </li>
 
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>Jenks, G. F.</strong> (1967). The Data Model Concept in Statistical Mapping. <em>International Yearbook of Cartography</em>, 7, 186-190.
+                            <li class="list-group-item px-0 py-3 text-secondary" id="ref-5">
+                                <strong>Jenks natural breaks</strong>, “Jenks natural breaks optimization History Description of method,” <em>Wikipedia, The Free Encyclopedia</em>. Accessed: Nov. 16, 2026. [Online]. Available: <a href="https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization" target="_blank" class="text-primary text-decoration-none">https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization</a>
                             </li>
 
-                            <li class="list-group-item px-0 py-3 text-secondary">
-                                <strong>Agustin, W. S. dkk.</strong> (2025). Clustering the Depression Prevalence in Indonesia Provinces through Natural Breaks Jenks Method. <em>Clinical Practice & Epidemiology in Mental Health</em>, 21, e17450179375982. 
-                                <br>
-                                <a href="https://doi.org/10.2174/0117450179375982250512114928" target="_blank" class="small text-primary text-decoration-none">
-                                    https://doi.org/10.2174/0117450179375982250512114928
-                                </a>
+                            <!-- Referensi Tambahan (6-20) langsung dalam 1 ol agar urutan nomor 1 s.d. 20 -->
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-6">
+                                <strong>I. Irfan, D. Dasrizal, and E. Zuriyani</strong>, “Spatial Analysis of the Impact of Population Density on Health Facilities in Nanggalo District Padang City,” <em>JPG (Jurnal Pendidikan Geografi)</em>, vol. 11, no. 2, Sep. 2024, doi: <a href="https://doi.org/10.20527/jpg.v11i2.20178" target="_blank" class="text-primary text-decoration-none">10.20527/jpg.v11i2.20178</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-7">
+                                <strong>Y. Leosari, J. A. Uelmen, and R. M. Carney</strong>, “Spatial evaluation of healthcare accessibility across archipelagic communities of Maluku Province, Indonesia,” <em>PLOS Global Public Health</em>, vol. 3, no. 3, Mar. 2023, doi: <a href="https://doi.org/10.1371/journal.pgph.0001600" target="_blank" class="text-primary text-decoration-none">10.1371/journal.pgph.0001600</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-8">
+                                <strong>A. Geofana</strong>, “GIS Application for Health Facility Coverage Mapping in Temanggung Regency, Central Java Province,” <em>Journal of Regional and Rural Development Planning</em>, vol. 5, no. 3, pp. 160–173, Oct. 2021, doi: <a href="https://doi.org/10.29244/jp2wd.2021.5.3.160-173" target="_blank" class="text-primary text-decoration-none">10.29244/jp2wd.2021.5.3.160-173</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-9">
+                                <strong>F. D. Cahyoko, N. O. Aditya, R. Darusasi, L. A. Kurniawati, and M. S. Nurmaulid</strong>, “Affordability Assessment of Community Health Centre Services in Klaten Regency,” <em>Journal of Public Health for Tropical and Coastal Region</em>, vol. 8, no. 2, pp. 142–150, Aug. 2025, doi: <a href="https://doi.org/10.14710/jphtcr.v8i2.27504" target="_blank" class="text-primary text-decoration-none">10.14710/jphtcr.v8i2.27504</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-10">
+                                <strong>A. P. S. D. M. Kusuma</strong>, “Analisis Spasial Kejadian Demam Berdarah Dengue Berdasarkan Kepadatan Penduduk,” <em>Unnes Journal of Public Health</em>, vol. 5, no. 1, pp. 48–56, 2016.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-11">
+                                <strong>J. Ni, Z. Wang, H. Li, J. Chen, and Q. Long</strong>, “Spatial accessibility and equity of community healthcare: unraveling the impact of varying time and transport mode,” <em>Front. Public Health</em>, vol. 12, 2024, doi: <a href="https://doi.org/10.3389/fpubh.2024.1380884" target="_blank" class="text-primary text-decoration-none">10.3389/fpubh.2024.1380884</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-12">
+                                <strong>Badan Pusat Statistik Kabupaten Semarang</strong>, <em>Kabupaten Semarang dalam Angka 2025</em>. 2025. Accessed: Nov. 16, 2026. [Online]. Available: <a href="https://semarangkab.bps.go.id/en/publication/2025/02/28/78761b982ba471d3553c1d8b/semarang-regency-in-figures-2025.html" target="_blank" class="text-primary text-decoration-none">https://semarangkab.bps.go.id/en/publication/2025/02/28/78761b982ba471d3553c1d8b/semarang-regency-in-figures-2025.html</a>
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-13">
+                                <strong>S. Data, D. Kesehatan, and K. Semarang</strong>, “DAFTAR PUSKESMAS KABUPATEN SEMARANG.” Accessed: Nov. 16, 2026. [Online]. Available: <a href="https://www.dinkessemarang.web.id/" target="_blank" class="text-primary text-decoration-none">https://www.dinkessemarang.web.id/</a>
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-14">
+                                <strong>A. Yudono, F. Afrianto, and A. D. Hariyanto</strong>, “The Evaluation of Geographical Health Facilities Structure in Makassar City, Indonesia,” <em>Int. J. Environ. Res. Public Health</em>, vol. 20, no. 6, Mar. 2023, doi: <a href="https://doi.org/10.3390/ijerph20065210" target="_blank" class="text-primary text-decoration-none">10.3390/ijerph20065210</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-15">
+                                <strong>QGIS Project</strong>, “QGIS User Guide: Foreword,” <em>QGIS Documentation</em>. Accessed: Nov. 23, 2026. [Online]. Available: <a href="https://docs.qgis.org/latest/en/docs/about/foreword.html" target="_blank" class="text-primary text-decoration-none">https://docs.qgis.org/latest/en/docs/about/foreword.html</a>
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-16">
+                                <strong>J. P. Wilayah, D. Kota, M. Wijdan Tiyasa, M. Fauzan, and S. Hafizh Nugraha</strong>, “Analisis Pola Persebaran dan Keterjangkauan Pusat Kesehatan Masyarakat di Kota Banjar dengan Analisis Buffering dan Near Neighbour Analysis Analysis of Distribution Patterns and Accessibility of Public Health Centers in Banjar City Using Buffering and Near Neighbor Analysis,” vol. 12, no. 1, pp. 43–54, 2026, [Online]. Available: <a href="http://ejournal2.undip.ac.id/index.php/ruang/" target="_blank" class="text-primary text-decoration-none">http://ejournal2.undip.ac.id/index.php/ruang/</a>
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-17">
+                                <strong>B. Obeidat and S. Alourd</strong>, “Healthcare equity in focus: bridging gaps through a spatial analysis of healthcare facilities in Irbid, Jordan,” <em>Int. J. Equity Health</em>, vol. 23, no. 1, Dec. 2024, doi: <a href="https://doi.org/10.1186/s12939-024-02120-8" target="_blank" class="text-primary text-decoration-none">10.1186/s12939-024-02120-8</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-18">
+                                <strong>I. Salsabilah, F. Cahyaning Arie, N. Pusporini, and F. Afrianto</strong>, “J U R N A L S O L M A Pemodelan Network Analysis terhadap Keterjangkauan Fasilitas Puskesmas Kota Malang,” <em>Jurnal SOLMA</em>, vol. 12, no. 2, pp. 522–535, 2023, doi: <a href="https://doi.org/10.2236/solma.v12i2.12119" target="_blank" class="text-primary text-decoration-none">10.2236/solma.v12i2.12119</a>.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-19">
+                                <strong>C. A. P. L. Brewer</strong>, “Evaluation of Methods for Classifying Epidemiological Data on Choropleth Maps in Series,” <em>Annals of the Association of American Geographers</em>, vol. 92, no. 4, pp. 662–681, 2002.
+                            </li>
+
+                            <li class="list-group-item px-0 py-3 text-secondary ref-extra d-none" id="ref-20">
+                                <strong>B. Jiang</strong>, “Head/tail Breaks: A New Classification Scheme for Data with a Heavy-tailed Distribution,” 2013.
                             </li>
                         </ol>
+
+                        <!-- Tombol Lihat Lebih Banyak / Tampilkan Lebih Sedikit -->
+                        <div class="text-center mt-4 pt-2">
+                            <button id="btnToggleReferences" class="btn btn-outline-primary rounded-pill px-4 py-2 shadow-sm">
+                                <i class="fa fa-chevron-down me-2"></i>Lihat Lebih Banyak (20 Referensi)
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>

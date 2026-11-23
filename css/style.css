@@ -470,3 +470,15 @@ html {
     background: #FEFCBF;
     border-color: #D69E2E;
 }
+
+/* Penomoran Rapi Daftar Referensi 1 sampai 20 */
+#daftarReferensi.list-group-numbered {
+    counter-reset: ref-section;
+}
+
+#daftarReferensi.list-group-numbered > .list-group-item::before {
+    content: counter(ref-section) ". ";
+    counter-increment: ref-section;
+    font-weight: 700;
+    color: #13C5DD;
+}
